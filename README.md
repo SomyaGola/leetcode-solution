@@ -12,6 +12,7 @@ leetcode solutions in java
 | [0053-maximum-subarray](https://github.com/SomyaGola/leetcode-solution/tree/master/0053-maximum-subarray) |
 | [0169-majority-element](https://github.com/SomyaGola/leetcode-solution/tree/master/0169-majority-element) |
 | [0189-rotate-array](https://github.com/SomyaGola/leetcode-solution/tree/master/0189-rotate-array) |
+| [0238-product-of-array-except-self](https://github.com/SomyaGola/leetcode-solution/tree/master/0238-product-of-array-except-self) |
 | [0283-move-zeroes](https://github.com/SomyaGola/leetcode-solution/tree/master/0283-move-zeroes) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/SomyaGola/leetcode-solution/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/SomyaGola/leetcode-solution/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
@@ -120,6 +121,7 @@ leetcode solutions in java
 ## Prefix Sum
 |  |
 | ------- |
+| [0238-product-of-array-except-self](https://github.com/SomyaGola/leetcode-solution/tree/master/0238-product-of-array-except-self) |
 | [0724-find-pivot-index](https://github.com/SomyaGola/leetcode-solution/tree/master/0724-find-pivot-index) |
 ## Brainteaser
 |  |
