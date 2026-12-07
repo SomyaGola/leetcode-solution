@@ -67,6 +67,7 @@ leetcode solutions in java
 | [0020-valid-parentheses](https://github.com/SomyaGola/leetcode-solution/tree/master/0020-valid-parentheses) |
 | [0058-length-of-last-word](https://github.com/SomyaGola/leetcode-solution/tree/master/0058-length-of-last-word) |
 | [0345-reverse-vowels-of-a-string](https://github.com/SomyaGola/leetcode-solution/tree/master/0345-reverse-vowels-of-a-string) |
+| [0415-add-strings](https://github.com/SomyaGola/leetcode-solution/tree/master/0415-add-strings) |
 | [0567-permutation-in-string](https://github.com/SomyaGola/leetcode-solution/tree/master/0567-permutation-in-string) |
 | [0709-to-lower-case](https://github.com/SomyaGola/leetcode-solution/tree/master/0709-to-lower-case) |
 | [0844-backspace-string-compare](https://github.com/SomyaGola/leetcode-solution/tree/master/0844-backspace-string-compare) |
@@ -81,6 +82,7 @@ leetcode solutions in java
 |  |
 | ------- |
 | [0189-rotate-array](https://github.com/SomyaGola/leetcode-solution/tree/master/0189-rotate-array) |
+| [0415-add-strings](https://github.com/SomyaGola/leetcode-solution/tree/master/0415-add-strings) |
 | [1025-divisor-game](https://github.com/SomyaGola/leetcode-solution/tree/master/1025-divisor-game) |
 | [1486-xor-operation-in-an-array](https://github.com/SomyaGola/leetcode-solution/tree/master/1486-xor-operation-in-an-array) |
 | [2769-find-the-maximum-achievable-number](https://github.com/SomyaGola/leetcode-solution/tree/master/2769-find-the-maximum-achievable-number) |
@@ -172,6 +174,7 @@ leetcode solutions in java
 ## Simulation
 |  |
 | ------- |
+| [0415-add-strings](https://github.com/SomyaGola/leetcode-solution/tree/master/0415-add-strings) |
 | [0682-baseball-game](https://github.com/SomyaGola/leetcode-solution/tree/master/0682-baseball-game) |
 | [0844-backspace-string-compare](https://github.com/SomyaGola/leetcode-solution/tree/master/0844-backspace-string-compare) |
 | [2390-removing-stars-from-a-string](https://github.com/SomyaGola/leetcode-solution/tree/master/2390-removing-stars-from-a-string) |
